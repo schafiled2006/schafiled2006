@@ -34,16 +34,15 @@
 </p>
 
 <p align="center">
-  <sub>Plus hands-on enterprise networking &amp; ops: <code>YARP</code> · <code>Clean Architecture</code> · <code>CQRS / MediatR</code> · <code>EF Core</code> · <code>Windows Server (AD/DNS/DHCP/GPO)</code> · <code>VMware ESXi</code> · <code>MikroTik</code> · <code>Wireshark</code> · <code>PRTG</code></sub>
+  <sub><code>YARP</code> · <code>Clean Architecture</code> · <code>CQRS / MediatR</code> · <code>EF Core</code> · <code>Windows Server (AD/DNS/DHCP/GPO)</code> · <code>ESXi</code> · <code>MikroTik</code> · <code>Wireshark</code> · <code>PRTG</code></sub>
 </p>
 
 ---
 
-### Live Activity & Stats
+### Live Activity &amp; Contributions
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=schafiled2006&show_icons=true&hide_border=true&bg_color=090d16&title_color=38bdf8&icon_color=10b981&text_color=cbd5e1" height="150" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com/?user=schafiled2006&hide_border=true&background=090d16&stroke=1e293b&ring=10b981&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=cbd5e1&currStreakNum=f8fafc&sideNums=f8fafc&dates=64748b" height="150" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=schafiled2006&hide_border=true&background=090d16&stroke=1e293b&ring=10b981&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=cbd5e1&currStreakNum=f8fafc&sideNums=f8fafc&dates=64748b" height="165" alt="GitHub Streak Stats" />
 </p>
 
 <p align="center">
