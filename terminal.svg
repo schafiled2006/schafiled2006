@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 265" width="1200" height="265" role="img" aria-label="Developer profile JSON terminal">
+  <rect width="1200" height="265" rx="12" fill="#090d16" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="0" y1="34" x2="1200" y2="34" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="22" cy="17" r="4.5" fill="#475569"/>
+  <circle cx="38" cy="17" r="4.5" fill="#475569"/>
+  <circle cx="54" cy="17" r="4.5" fill="#475569"/>
+  <text x="80" y="21" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">mikaeil@tehran: ~/profile</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14">
+    <text x="34" y="66" fill="#10b981">$ <tspan fill="#e2e8f0">cat profile.json</tspan></text>
+
+    <text x="34" y="96" fill="#64748b">{</text>
+    <text x="58" y="120"><tspan fill="#38bdf8">"role"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#a7f3d0">"Junior Backend Developer (.NET 8) | Infra &amp; Applied AI"</tspan><tspan fill="#94a3b8">,</tspan></text>
+    <text x="58" y="144"><tspan fill="#38bdf8">"architecture"</tspan><tspan fill="#94a3b8">: [</tspan><tspan fill="#e2e8f0">"Clean Arch"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#e2e8f0">"CQRS/MediatR"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#e2e8f0">"Microservices"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#e2e8f0">"YARP"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#e2e8f0">"JWT Rotation"</tspan><tspan fill="#94a3b8">],</tspan></text>
+    <text x="58" y="168"><tspan fill="#38bdf8">"infrastructure"</tspan><tspan fill="#94a3b8">: [</tspan><tspan fill="#e2e8f0">"Linux"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#e2e8f0">"AD/DNS/DHCP/GPO"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#e2e8f0">"MikroTik"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#e2e8f0">"Wireshark"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#e2e8f0">"PRTG"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#e2e8f0">"ESXi"</tspan><tspan fill="#94a3b8">],</tspan></text>
+    <text x="58" y="192"><tspan fill="#38bdf8">"experience"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#e2e8f0">"Network &amp; Help Desk Intern @ NOET (5 mo)  •  hb13.ir  •  ariyanmahd.ir"</tspan><tspan fill="#94a3b8">,</tspan></text>
+    <text x="58" y="216"><tspan fill="#38bdf8">"credentials"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#e2e8f0">"Stanford Medicine AI/ML in Precision Medicine (40h)"</tspan></text>
+    <text x="34" y="240" fill="#64748b">}</text>
+
+    <rect x="52" y="227" width="8" height="15" fill="#10b981">
+      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
